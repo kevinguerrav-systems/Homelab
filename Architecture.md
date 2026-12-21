@@ -5,13 +5,13 @@
 
 ### VLANs
 
-| Name             | VLAN Id |
-| :---             |  :---:  | 
-| Outside          |   10    |
-| Management       |   20    |
-| Data             |   30    |
-| Guest            |   40    |
-| Network Services |   50    | 
+| Name             | VLAN Id | Subnet         |
+| :---             |  :---:  | :---:          |
+| Outside          |   10    | 192.168.1.0/24 |
+| Management       |   20    | 10.20.0.0/24   |
+| Data             |   30    | 10.30.0.0/24   |
+| Guest            |   40    | 10.40.0.0/24   |
+| Network Services |   50    | 10.50.0.0/24   |
 
 ### Firewall Security Zones
 
