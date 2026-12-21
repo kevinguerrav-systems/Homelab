@@ -3,6 +3,16 @@
 ## Network Architecture
 
 
+### Critical Services
+
+Planning to implement HA on most of these, but I first want to get automated configuration setup
+
+| Type            | Service   | VM Name | VM Host    |  HA   |
+| :---            | :---      | :---    | :---       | :---: |
+| Firewall/Router | VyOS      | VyOS-01 | Epimetheus |  No   |
+| DHCP            | ISC Kea   | DHCP-01 | Epimetheus |  No   |
+| DNS             | ISC Bind9 | DNS-01  | Epimetheus |  No   |
+
 ### VLANs
 
 | Name             | VLAN Id | Subnet         |
