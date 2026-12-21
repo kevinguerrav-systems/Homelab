@@ -3,8 +3,10 @@
 ## Network Architecture
 
 ### Firewall Security Zones
+
 | Source/Destination | MGMT | DATA | GUEST | OUTSISDE | LOCAL |
-| ;--- | ;---; | ;---; | ;---; | ;---; | ---; |
+| :--- | :---: | :---: | :---: | :---: | ---: |
+| MGMT | -- | Allow | Allow | Allow | Allow |
 
 
 ## Planned
