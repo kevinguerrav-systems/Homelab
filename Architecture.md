@@ -48,11 +48,3 @@ Hephaestus - Ansible
 netdisco
 librenms
 
-## Notes
-
-### VyOS LOCAL zone firewall ruleset incomplete
- As of 2026-12-21, VyOS firewall security zones are configured on a member interface basis. This does not imply that a packet originating from one subnet must necessarily abide to the security ruleset applied to the respective destination subnet, as again, these zones are set by interface. Currently, a device in the Guest subnet can talk to the SSH port of VyOS-01 (10.20.0.254) despite the GUEST-TO-MGMT ruleset being set to RETURN ONLY, as it is actually correctly following the GUEST-TO-LOCAL ruleset. 
-
-This a pretty big oversight, but I have not yet implemented a fix, due to the fact that devices in the Guest subnet need to send unicast DHCP traffic to the VyOS firewall for DHCP relay dring lease renewals. Technically, I don't think this is a problem for initial discovery, as that traffic is l2 broadcast and unicast (as the DHCPREQUEST transaction takes place). 
-
-I'll look into possible solutions as this homelab matures, but unathorized guest traffic to the VyOS is not a major concern, as the only potential attack surface on any of the VyOS IP addresses is SSH, and it's already protected via password authentication (need to also change this public key authentication)
