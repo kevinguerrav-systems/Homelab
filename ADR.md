@@ -3,6 +3,8 @@
 ## 2026-12-21 
 
 ### VyOS LOCAL zone firewall ruleset incomplete
+
+#### Summary
 * Potential Impact: Unauthorized SSH access on `VyOS-01` from Guest VLAN
 * Potential Mitigation Strategy: Specify rulesets for traffic between `LOCAL` and each security zone
 * Trigger to Revisit: When Guest WLAN gets actual users
