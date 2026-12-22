@@ -25,13 +25,14 @@ Planning to implement HA on most of these, but I first want to get automated con
 
 ### Firewall Security Zones
 
-| Source/Destination | MGMT        | DATA         | GUEST        |  NET-SRV     |  OUTSISDE | LOCAL           |
-| :---               | :--:        | :---:        | :---:        |  :---:       |  :---:    | :---:           | 
-| MGMT               | --          | Allow        | Allow        |  Allow       |  Allow    | Allow           | 
-| DATA               | Return only |  --          | Allow        |  Allow       |  Allow    | Net relays only |
-| GUEST              | Return only | Return only  | --           |  Allow       |  Allow    | Net relays only |
-| NET-SRV            | Allow       | Allow        | Allow        |  --          |  Allow    | Net relays only |
-| Outside            | Return only | Return only  | Return only  |  Return only |  --       | Limited?        |
+| Source/Destination | MGMT        | DATA         | GUEST       | NET-SRV     | OUTSISDE | LOCAL        |
+| :---               | :--:        | :---:        | :---:       | :---:       | :---:    | :---:        | 
+| MGMT               | --          | Allow        | Allow       | Allow       | Allow    | Allow        |
+| DATA               | Return only |  --          | Allow       | Allow       | Allow    | Allow        |
+| GUEST              | Return only | Return only  | --          | Allow       | Allow    | Allow        |
+| NET-SRV            | Allow       | Allow        | Allow       | --          | Allow    | Allow        | 
+| OUTSIDE            | Return only | Return only  | Return only | Return only | --       | Return only  | 
+| LOCAL              | Allow       | Allow        | Allow       | Allow       | Allow    | --           |
 
 
 
